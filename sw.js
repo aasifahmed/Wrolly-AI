@@ -1,6 +1,6 @@
 // Wrolly-AI service worker: makes the app installable and lets the page open offline.
 // Bump the version number below whenever you want every visitor to refresh the cached files.
-const CACHE = "wrolly-ai-v2";
+const CACHE = "wrolly-ai-v3";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "favicon.svg", "favicon-32.png", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => {

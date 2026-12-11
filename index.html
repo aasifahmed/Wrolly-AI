@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-7J67KDDKQJ"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7J67KDDKQJ"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -29,13 +29,12 @@
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#9B8CFF"/><stop offset=".55" stop-color="#FF9EC7"/><stop offset="1" stop-color="#8CF5D2"/>
-    </linearGradient>
+    <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14264F"/><stop offset="1" stop-color="#0A1330"/></linearGradient>
+    <linearGradient id="lw" x1="9" y1="0" x2="39" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
     <symbol id="logo" viewBox="0 0 48 48">
-      <rect width="48" height="48" rx="14" fill="url(#lg)"/>
-      <path d="M12 19l5.5 15L24 23l6.5 11L36 19" fill="none" stroke="#120F2E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M37 4Q37.8 9.2 43 10Q37.8 10.8 37 16Q36.2 10.8 31 10Q36.2 9.2 37 4Z" fill="#fff"/>
+      <rect width="48" height="48" rx="14" fill="url(#lbg)"/>
+      <rect x=".75" y=".75" width="46.5" height="46.5" rx="13.25" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="1.5"/>
+      <path d="M9 11L16.5 31L24 17L31.5 31L39 11" fill="none" stroke="url(#lw)" stroke-width="4.6" stroke-linejoin="miter" stroke-miterlimit="6"/>
     </symbol>
   </defs>
 </svg>
@@ -74,7 +73,7 @@
 
   <div class="dock">
   <form id="form" autocomplete="off">
-    <textarea id="input" rows="1" placeholder="Message Wrolly-AI…" aria-label="Message"></textarea>
+    <textarea id="input" rows="1" enterkeyhint="enter" placeholder="Message Wrolly-AI…" aria-label="Message"></textarea>
     <button class="send" id="send" aria-label="Send" disabled>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
     </button>

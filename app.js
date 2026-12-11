@@ -213,7 +213,11 @@ input.addEventListener("input", () => {
   input.style.height = "auto"; input.style.height = Math.min(input.scrollHeight, 160) + "px";
   sendBtn.disabled = busy || cooling || !input.value.trim();
 });
-input.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); $("#form").requestSubmit(); } });
+// Desktop: Enter sends, Shift+Enter adds a new line. Phones/tablets: Enter adds a new line, use the send button.
+const isTouch = () => matchMedia("(pointer: coarse)").matches;
+input.addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.shiftKey && !e.isComposing && !isTouch()){ e.preventDefault(); $("#form").requestSubmit(); }
+});
 restore();
 try { // keep the wait going if the page is refreshed during the 15 seconds
   const left = COOLDOWN - Math.floor((Date.now() - (+localStorage.getItem("wrolly-ai-last") || 0)) / 1000);

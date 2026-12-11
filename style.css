@@ -34,8 +34,8 @@ header{
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
 .brand h1{font:700 1.2rem/1.1 var(--serif);letter-spacing:.01em;white-space:nowrap}
 .brand small{display:block;color:var(--muted);font-size:.78rem;margin-top:3px}
-.logo{width:40px;height:40px;flex:none;filter:drop-shadow(0 0 12px rgba(155,140,255,.55))}
-.logo.big{width:84px;height:84px;margin:0 auto 24px;filter:drop-shadow(0 0 28px rgba(255,158,199,.5))}
+.logo{width:40px;height:40px;flex:none;filter:drop-shadow(0 0 12px rgba(110,150,255,.5))}
+.logo.big{width:84px;height:84px;margin:0 auto 24px;filter:drop-shadow(0 0 28px rgba(110,150,255,.45))}
 body.busy .logo{animation:pulse 1.2s ease-in-out infinite}
 @keyframes pulse{50%{transform:scale(1.1) rotate(-4deg)}}
 .ghost{
